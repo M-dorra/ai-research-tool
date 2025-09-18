@@ -4,7 +4,7 @@ This project is a Streamlit web application that lets you:
 
 - Input article URLs
 - Scrape and process their content
-- Ask natural language questions about the articles
+- Ask questions about the articles
 - Get answers with sources, powered by LangChain, Hugging Face, or OpenAI
 - It supports both local LLM inference and OpenAI’s API.
 
