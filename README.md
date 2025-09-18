@@ -66,3 +66,8 @@ Then open **http://localhost:8501** in your browser.
 
 ## 🎥 Demonstration
 
+<img width="1919" height="775" alt="Screenshot 2025-09-18 215525" src="https://github.com/user-attachments/assets/4bf937a5-59ff-4756-a250-97ee2ef2d42a" />
+
+---
+
+<img width="1919" height="704" alt="Screenshot 2025-09-18 215313" src="https://github.com/user-attachments/assets/954746c0-f35d-4c26-8a68-a5ff45f0b146" />
