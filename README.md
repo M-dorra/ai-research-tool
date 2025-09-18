@@ -44,7 +44,7 @@ Create a .env file in the root folder and add your OpenAI key (only needed if yo
 
 Run the Streamlit app:
 ```bash
-streamlit run app.py
+streamlit run main.py
 ```
 Then open **http://localhost:8501** in your browser.
 
